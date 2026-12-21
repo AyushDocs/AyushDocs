@@ -44,7 +44,7 @@ A Redis-compatible server written from scratch in **Java**, tested with the real
 
 ## Experience
 
-- **Backend Engineering Intern, RohIndia** (Aug 2025 to Aug 2026): REST APIs across 15-20 products, a CI/CD redesign in GitHub Actions that cut build time by 62%, and backend design for an AI code assistant and an ERP platform.
+- **Backend Engineering Intern, RohIndia** (Aug 2025 to Aug 2026): REST APIs across 15-20 products, a CI/CD redesign in GitHub Actions that cut build time by 52% (3m17s to 1m35s), and backend design for an AI code assistant and an ERP platform.
 - **Research Intern, IIT Delhi QMD Hub** (Jun to Jul 2026): a Python simulation framework and nonlinear solver for semiconductor device physics.
 
 ---
